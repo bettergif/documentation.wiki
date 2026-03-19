@@ -1,0 +1,1 @@
+# BetterGIF Wiki
